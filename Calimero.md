@@ -1,5 +1,3 @@
-# Calimero
-
 ![Calimero Screenshot](https://i.imgur.com/6q0Om5K.png)
 
 Calimero is a desktop application that helps you handling your RICO definitions. 
