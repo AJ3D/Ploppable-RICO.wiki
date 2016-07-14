@@ -15,4 +15,4 @@ Calimero is a desktop application that helps you handling your RICO definitions.
 
 Download here: 
 
-[Calimero Version 0.3](https://github.com/clausthaler-devel/Calimero/blob/master/Calimero/Install/Calimero-setup-0.3.exe?raw=true)
+[Calimero Version 0.3](https://github.com/clausthaler-devel/Calimero/blob/master/Calimero/Install/Calimero-setup-0.31.exe?raw=true)
