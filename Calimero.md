@@ -14,3 +14,5 @@ Calimero is a desktop application that helps you handling you RICO definitions.
 * Easily Share and receive RICO definitions via the power of the internet.
 
 Download here: 
+
+[Calimero Version 0.3](https://github.com/clausthaler-devel/Calimero/blob/master/Calimero/Install/Calimero-setup-0.3.exe?raw=true)
