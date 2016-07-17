@@ -9,8 +9,12 @@ Calimero is a desktop application that helps you handling your RICO definitions.
 * Can handle multi-building RICO definitions
 * Search for assets
 * Easy asset browsing
-* Easily Share and receive RICO definitions via the power of the internet
+* Easily Share and receive RICO definitions via the power of the internet (1)
 
 Download here: 
 
 [Calimero Version 0.3](https://github.com/clausthaler-devel/Calimero/blob/master/Calimero/Install/Calimero-setup-0.31.exe?raw=true)
+
+
+
+(1) Anybody can anonymously upload his/her definitions. If you are the author of an asset and want an "offical" upload, please send me  ( tailgunnerxt ) a private message via Steam so I can add you to the database as an author.
