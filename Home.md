@@ -42,7 +42,7 @@ In xml format the same looks like
 
 As you can see this is way more verbose, however as you surely can tell it also makes it possible to put more than one definition in one file. 
 
-The most important field is _service_. It decides which AI is used for the redesigned building and therfore which other fields you can use. 
+The most important field is _service_. It decides which AI is used for the redesigned building and therfore which other fields you can use. See [Services and fields](Services-and-fields)
 
 
 
