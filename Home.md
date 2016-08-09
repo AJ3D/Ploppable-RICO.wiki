@@ -31,11 +31,20 @@ In xml format the same looks like
     <?xml version="1.0" encoding="utf-8"?>
     <PloppableRICODefinition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
       <Buildings>
-        <Building service="industrial" sub-service="generic" construction-cost="222200" ui-category="industrial" level="2" workplaces="111,121,13,14" />
+        <Building 
+            service="industrial" 
+            sub-service="generic" 
+            construction-cost="222200" 
+            level="2" 
+            workplaces="111,121,13,14" />
       </Buildings>
     </PloppableRICODefinition>
 
-As you can see this is way more verbose, however as you surely can tell it also makes it possible to put more than one definition in one file.
+As you can see this is way more verbose, however as you surely can tell it also makes it possible to put more than one definition in one file. 
+
+The most important field is _service_. It decides which AI is used for the redesigned building and therfore which other fields you can use. 
+
+
 
 
 The Rico format
